@@ -1,5 +1,10 @@
 # Wiki Home
 
+> [!WARNING]  
+> The contents of this wiki were created by converting a [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) [dump](dump/2026-01-21-dump.xml)
+> from the deprecated wiki.geojson.org using [mediawiki-to-github](https://github.com/dbookstaber/mediawiki-to-github/),
+> are intended solely as a record of the final state of wiki.geojson.org, and **must not** be edited.
+
 Welcome to the wiki. Click on the links below to navigate the content:
 
 * [Main Page](Main-Page)
